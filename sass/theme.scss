@@ -195,3 +195,19 @@ p > code {
 img {
     max-width: 100%;
 }
+
+.clip {
+    margin: 1.5em 0;
+
+    video {
+        display: block;
+        max-width: 100%;
+        height: auto;
+    }
+
+    figcaption {
+        font-size: 0.9em;
+        opacity: 0.8;
+        margin-top: 0.4em;
+    }
+}
